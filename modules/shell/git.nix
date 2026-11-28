@@ -22,16 +22,20 @@ in
       settings = {
         alias = {
           "a" = "add";
-          "c" = "commit -m";
+          "br" = "branch";
+          "c" = "commit";
+          "co" = "checkout";
+          "d" = "diff";
+          "h" = "log --oneline";
           "p" = "push";
+          "pp" = "pull";
           "r" = "restore";
           "s" = "status";
-          "br" = "branch";
-          "co" = "checkout";
-          "pp" = "pull";
+          "ss" = "status --short";
+          "sw" = "switch";
         };
         core = {
-          editor = "vim";
+          editor = "nvim";
           pager = "bat -p";
         };
         pull = {
@@ -47,4 +51,4 @@ in
       };
     };
   };
-} 
+}
