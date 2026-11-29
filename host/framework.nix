@@ -77,18 +77,11 @@ in
           transform = 0;
         }
         {
-          output = "DP-10";
-          mode = "1920x1080@100";
+          output = "DP-4";
+          mode = "3440x14400@175";
           position = "0x0";
-          scale = 1;
+          scale = 1.25;
           transform = 0;
-        }
-        {
-          output = "DP-12";
-          mode = "1920x1080@60";
-          position = "1920x0";
-          scale = 1;
-          transform = 1;
         }
         {
           output = "";
