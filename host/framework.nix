@@ -80,7 +80,7 @@ in
           output = "DP-4";
           mode = "3440x14400@175";
           position = "0x0";
-          scale = 1.25;
+          scale = 1.60;
           transform = 0;
         }
         {
